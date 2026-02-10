@@ -139,3 +139,60 @@ All endpoints should return JSON in this format:
 ```
 
 For GET requests, `data` should be an array. For POST requests, `data` should be the created object with an `id`.
+
+## Verified Screenshots
+
+### Students
+
+**GET /students**
+![GET /students](student/public/assets/get_students.png)
+
+**POST /students**
+![POST /students](student/public/assets/post_students.png)
+
+### Instructors
+
+**GET /instructors**
+![GET /instructors](student/public/assets/get_instructors.png)
+
+**POST /instructors**
+![POST /instructors](student/public/assets/post_instructors.png)
+
+### Enrollments
+
+**GET /enrollments**
+![GET /enrollments](student/public/assets/get_enrollments.png)
+
+**POST /enrollments**
+![POST /enrollments](student/public/assets/post_enrollments.png)
+
+### Courses
+
+**GET /courses**
+![GET /courses](student/public/assets/get_courses.png)
+
+**POST /courses**
+![POST /courses](student/public/assets/post_courses.png)
+
+### Assignments
+
+**GET /assignments**
+![GET /assignments](student/public/assets/get_assignments.png)
+
+**POST /assignments**
+![POST /assignments](student/public/assets/post_assignments.png)
+
+### Grades
+
+**GET /grades**
+![GET /grades](student/public/assets/get_grades.png)
+
+**POST /grades**
+![POST /grades](student/public/assets/post_grades.png)
+
+
+
+
+
+
+

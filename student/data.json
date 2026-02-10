@@ -87,6 +87,28 @@
       "gpa": 3.6,
       "year": "Sophomore",
       "active": true
+    },
+    {
+      "firstName": "Test",
+      "lastName": "Student",
+      "email": "test.student@university.edu",
+      "enrollmentDate": "2025-01-15",
+      "major": "Computer Science",
+      "gpa": 3.5,
+      "year": "Freshman",
+      "active": true,
+      "id": 9
+    },
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@university.edu",
+      "enrollmentDate": "2025-02-10",
+      "major": "Computer Science",
+      "gpa": 3.8,
+      "year": "Freshman",
+      "active": true,
+      "id": 10
     }
   ],
   "instructors": [
@@ -139,6 +161,37 @@
       "hireDate": "2017-01-15",
       "officeLocation": "Data Center 102",
       "specialty": "Machine Learning"
+    },
+    {
+      "firstName": "Dr. Test",
+      "lastName": "Instructor",
+      "email": "test.instructor@university.edu",
+      "department": "Computer Science",
+      "hireDate": "2025-01-15",
+      "officeLocation": "Tech Building 100",
+      "specialty": "Software Engineering",
+      "id": 106
+    },
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@university.edu",
+      "enrollmentDate": "2025-02-10",
+      "major": "Computer Science",
+      "gpa": 3.8,
+      "year": "Freshman",
+      "active": true,
+      "id": 107
+    },
+    {
+      "firstName": "Dr. Alice",
+      "lastName": "Reynolds",
+      "email": "alice.reynolds@university.edu",
+      "department": "Physics",
+      "hireDate": "2020-08-15",
+      "officeLocation": "Science Hall 204",
+      "specialty": "Quantum Mechanics",
+      "id": 108
     }
   ],
   "courses": [
@@ -151,7 +204,11 @@
       "instructorId": 102,
       "capacity": 30,
       "schedule": {
-        "days": ["Monday", "Wednesday", "Friday"],
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
         "time": "09:00-09:50",
         "room": "Tech 101"
       },
@@ -166,11 +223,16 @@
       "instructorId": 101,
       "capacity": 25,
       "schedule": {
-        "days": ["Tuesday", "Thursday"],
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
         "time": "10:00-11:50",
         "room": "Tech 205"
       },
-      "prerequisites": ["CS101"]
+      "prerequisites": [
+        "CS101"
+      ]
     },
     {
       "id": 203,
@@ -181,11 +243,16 @@
       "instructorId": 101,
       "capacity": 25,
       "schedule": {
-        "days": ["Monday", "Wednesday"],
+        "days": [
+          "Monday",
+          "Wednesday"
+        ],
         "time": "14:00-15:50",
         "room": "Tech 308"
       },
-      "prerequisites": ["CS201"]
+      "prerequisites": [
+        "CS201"
+      ]
     },
     {
       "id": 204,
@@ -196,11 +263,16 @@
       "instructorId": 102,
       "capacity": 28,
       "schedule": {
-        "days": ["Tuesday", "Thursday"],
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
         "time": "13:00-14:20",
         "room": "Tech 115"
       },
-      "prerequisites": ["CS101"]
+      "prerequisites": [
+        "CS101"
+      ]
     },
     {
       "id": 205,
@@ -211,11 +283,17 @@
       "instructorId": 104,
       "capacity": 30,
       "schedule": {
-        "days": ["Monday", "Wednesday", "Friday"],
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
         "time": "11:00-11:50",
         "room": "Tech 220"
       },
-      "prerequisites": ["CS201"]
+      "prerequisites": [
+        "CS201"
+      ]
     },
     {
       "id": 206,
@@ -226,7 +304,10 @@
       "instructorId": 103,
       "capacity": 35,
       "schedule": {
-        "days": ["Tuesday", "Thursday"],
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
         "time": "09:00-10:20",
         "room": "Math 150"
       },
@@ -241,11 +322,55 @@
       "instructorId": 105,
       "capacity": 20,
       "schedule": {
-        "days": ["Monday", "Wednesday"],
+        "days": [
+          "Monday",
+          "Wednesday"
+        ],
         "time": "15:00-16:50",
         "room": "Data 201"
       },
-      "prerequisites": ["CS201", "MATH210"]
+      "prerequisites": [
+        "CS201",
+        "MATH210"
+      ]
+    },
+    {
+      "code": "CS400",
+      "name": "Test Course",
+      "credits": 3,
+      "department": "Computer Science",
+      "instructorId": 101,
+      "capacity": 30,
+      "schedule": {
+        "days": [
+          "Monday",
+          "Wednesday"
+        ],
+        "time": "10:00-11:00",
+        "room": "Tech 100"
+      },
+      "prerequisites": [],
+      "id": 208
+    },
+    {
+      "code": "CS400",
+      "name": "Advanced Software Engineering",
+      "credits": 4,
+      "department": "Computer Science",
+      "instructorId": 101,
+      "capacity": 30,
+      "schedule": {
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
+        "time": "14:00-15:50",
+        "room": "Tech 101"
+      },
+      "prerequisites": [
+        "CS301"
+      ],
+      "id": 209
     }
   ],
   "enrollments": [
@@ -374,6 +499,24 @@
       "grade": "A-",
       "status": "completed",
       "semester": "Fall 2024"
+    },
+    {
+      "studentId": 1,
+      "courseId": 201,
+      "enrollmentDate": "2025-01-15",
+      "grade": null,
+      "status": "enrolled",
+      "semester": "Spring 2025",
+      "id": 315
+    },
+    {
+      "studentId": 1,
+      "courseId": 204,
+      "enrollmentDate": "2025-02-12",
+      "grade": null,
+      "status": "enrolled",
+      "semester": "Spring 2025",
+      "id": 316
     }
   ],
   "assignments": [
@@ -430,6 +573,44 @@
       "dueDate": "2025-02-20",
       "maxPoints": 35,
       "type": "homework"
+    },
+    {
+      "courseId": 201,
+      "title": "Test Assignment",
+      "description": "This is a test assignment",
+      "dueDate": "2025-03-01",
+      "maxPoints": 100,
+      "type": "homework",
+      "id": 407
+    },
+    {
+      "code": "CS400",
+      "name": "Advanced Software Engineering",
+      "credits": 4,
+      "department": "Computer Science",
+      "instructorId": 101,
+      "capacity": 30,
+      "schedule": {
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
+        "time": "14:00-15:50",
+        "room": "Tech 101"
+      },
+      "prerequisites": [
+        "CS301"
+      ],
+      "id": 408
+    },
+    {
+      "courseId": 204,
+      "title": "Build an API",
+      "description": "Create a REST API for a university system.",
+      "dueDate": "2025-02-20",
+      "maxPoints": 100,
+      "type": "Project",
+      "id": 409
     }
   ],
   "grades": [
@@ -480,6 +661,22 @@
       "score": 36,
       "submittedDate": "2024-10-15",
       "feedback": "Good analysis, could improve efficiency"
+    },
+    {
+      "enrollmentId": 1,
+      "assignmentId": 1,
+      "score": 95,
+      "submittedDate": "2025-02-01",
+      "feedback": "Excellent work!",
+      "id": 507
+    },
+    {
+      "enrollmentId": 301,
+      "assignmentId": 401,
+      "score": 95,
+      "submittedDate": "2025-02-18",
+      "feedback": "Excellent work!",
+      "id": 508
     }
   ]
 }
